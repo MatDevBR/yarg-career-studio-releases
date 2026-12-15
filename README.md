@@ -6,7 +6,7 @@ It **does not modify YARG** and never touches your YARG profiles, saves or setti
 
 **[⬇ Download the latest version](https://github.com/MatDevBR/yarg-career-studio-releases/releases)** · [Source code, full guide and screenshots](https://github.com/MatDevBR/yarg-career-studio) · *[Português](https://github.com/MatDevBR/yarg-career-studio/blob/main/README.pt-BR.md)*
 
-![Campaign shelf](https://raw.githubusercontent.com/MatDevBR/yarg-career-studio/main/docs/images/estante.png)
+![Campaign shelf](https://raw.githubusercontent.com/MatDevBR/yarg-career-studio/main/docs/images/en/estante.png)
 
 ## What you can do
 
@@ -15,7 +15,7 @@ It **does not modify YARG** and never touches your YARG profiles, saves or setti
 - **Find missing charts (optional, off by default):** search community charts on Chorus Encore and install the one you pick. Nothing downloads without your click.
 - **Campaign shelf:** your campaigns with covers and a Play button that opens YARG.
 
-![Game Careers](https://raw.githubusercontent.com/MatDevBR/yarg-career-studio/main/docs/images/carreiras.png)
+![Game Careers](https://raw.githubusercontent.com/MatDevBR/yarg-career-studio/main/docs/images/en/carreiras.png)
 
 ## Install
 
